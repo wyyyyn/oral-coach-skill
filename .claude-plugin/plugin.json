@@ -1,0 +1,9 @@
+{
+  "name": "oral-coach",
+  "description": "Oral English Coach for Chinese speakers — turns Chinese expressions into idiomatic spoken English with casual/neutral/formal registers",
+  "version": "1.0.0",
+  "author": {
+    "name": "wyyyyn",
+    "email": "yuning@wyyyyn.com"
+  }
+}
